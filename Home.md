@@ -56,7 +56,7 @@ Email: handangjh@163.com
 
 * **Guo, J.**, Wang, X., Xiao, C., Liu, L., Wang, T., & Shen, C. Evaluation of the temperature downscaling performance of PRECIS to the BCC-CSM2-MR model over China. Climate Dynamics, 2022, 1-17.
 
-* Zhuo, C.,** Guo, J.***, Li W., Zhang F., Chan, Xiao C., Pan Z., Changes in wind energy potential over China using a regional climate model ensemble. Renewable and Sustainable Energy Reviews, 2022, 159, 112219.
+* Zhuo, C.,**Guo, J.***, Li W., Zhang F., Chan, Xiao C., Pan Z., Changes in wind energy potential over China using a regional climate model ensemble. Renewable and Sustainable Energy Reviews, 2022, 159, 112219.
 
 * Wu, Y., **Guo, J.,*** Lin, H., Bai, J., & Wang, X., Spatiotemporal patterns of future temperature and precipitation over China projected by PRECIS under RCPs. Atmospheric Research, 2022, 249, 105303.
 
