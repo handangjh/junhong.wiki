@@ -27,7 +27,7 @@ Email: handangjh@163.com
 
 ## PUBLICATIONS
 
-* Pan Z., Liu C., Chen Z., Wang H., Wang X., **Guo J.***, Li W.**. Quantifying spatiotemporal shifts in photovoltaic potential across China under 1.5°C and 2.0°C global warming scenarios. Applied Energy, 2025.
+* Pan Z., Liu C., Chen Z., Wang H., Wang X., **Guo J.***, et al., Quantifying spatiotemporal shifts in photovoltaic potential across China under 1.5°C and 2.0°C global warming scenarios. Applied Energy, 2025.
 
 * Chen, Z., Li W., Pan Z.R., **Guo J.***. Spatiotemporal changes in PV potential and extreme characteristics in China under SSP scenarios, Energy, 2025. 135215.
 
